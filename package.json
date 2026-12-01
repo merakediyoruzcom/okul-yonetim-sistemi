@@ -1,0 +1,14 @@
+{
+  "name": "okul-yonetim-sistemi",
+  "version": "1.0.0",
+  "description": "Çevrimdışı Türkçe Okul Yönetim Sistemi (Node.js + SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT"
+}
